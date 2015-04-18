@@ -15,7 +15,8 @@ create table merchandise (
     item varchar(500) not null,
     num integer not null,
     cost integer not null,
-    comment text
+    comment text,
+    created CURRENT_TIMESTAMP
 );
 create table bid (
     bid integer primary key autoincrement,
@@ -23,6 +24,6 @@ create table bid (
     character varchar(200) not null,
     num integer not null,
     comment text,
-    reply text
+    created CURRENT_TIMESTAMP
 );
 ```
