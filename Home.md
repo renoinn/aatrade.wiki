@@ -7,6 +7,7 @@ Welcome to the aatrade wiki!
 - 販売/買取終わったら、終了ボタン押してクローズする
 
 ##### DB
+```
 create table merchandise (
     mid integer primary key autoincrement,
     type varchar(10) not null,
@@ -24,3 +25,4 @@ create table bid (
     comment text,
     reply text
 );
+```
