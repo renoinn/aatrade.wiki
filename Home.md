@@ -8,22 +8,27 @@ Welcome to the aatrade wiki!
 
 ##### DB
 ```
-create table merchandise (
+create table merchandise (     
     mid integer primary key autoincrement,
-    type varchar(10) not null,
-    character varchar(200) not null,
-    item varchar(500) not null,
-    num integer not null,
+    type text not null,        
+    character text not null,   
+    item text not null,        
+    num integer not null,      
     cost integer not null,
+    closed integer not null default 0,
+    deleted integer default 0,
+    delete_code integer not null,   
     comment text,
-    created CURRENT_TIMESTAMP
+    created default CURRENT_TIMESTAMP
 );
 create table bid (
     bid integer primary key autoincrement,
     mid integer not null,
-    character varchar(200) not null,
+    character text not null,
     num integer not null,
+    deleted integer default 0,
+    delete_code integer not null,   
     comment text,
-    created CURRENT_TIMESTAMP
+    created default CURRENT_TIMESTAMP
 );
 ```
