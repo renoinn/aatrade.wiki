@@ -21,6 +21,7 @@ create table merchandise (
     delete_code integer not null,   
     comment text,
     created default CURRENT_TIMESTAMP
+    updated text,
 );
 create table bid (
     bid integer primary key autoincrement,
@@ -31,5 +32,9 @@ create table bid (
     delete_code integer not null,   
     comment text,
     created default CURRENT_TIMESTAMP
+    updated text,
 );
+
+create table merchandise(mid, type, closed, deleted, created);
+create table bid(mid, bid, deleted, created);
 ```
