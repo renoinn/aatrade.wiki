@@ -9,19 +9,19 @@ Welcome to the aatrade wiki!
 
 ##### DB
 ```
-create table merchandise (     
+create table merchandise (
     mid integer primary key autoincrement,
-    type text not null,        
-    character text not null,   
-    item text not null,        
-    num integer not null,      
+    type text not null,
+    character text not null,
+    item text not null,
+    num integer not null,
     cost integer not null,
-    closed integer not null default 0,
+    closed integer default 0,
     deleted integer default 0,
-    delete_code integer not null,   
+    delete_code integer not null,
     comment text,
-    created default CURRENT_TIMESTAMP
-    updated text,
+    created default CURRENT_TIMESTAMP,
+    updated text
 );
 create table bid (
     bid integer primary key autoincrement,
@@ -29,10 +29,11 @@ create table bid (
     character text not null,
     num integer not null,
     deleted integer default 0,
-    delete_code integer not null,   
+    closed integer default 0,
+    delete_code integer not null,
     comment text,
-    created default CURRENT_TIMESTAMP
-    updated text,
+    created default CURRENT_TIMESTAMP,
+    updated text
 );
 
 create table merchandise(mid, type, closed, deleted, created);
